@@ -53,7 +53,7 @@ In meinem Portfolio stelle ich ausgewählte Projekte
 aus meiner bisherigen Umschulung vor:
 
 - Warenlagerverwaltung – C#, Entity Framework Core, SQL
-- Kontaktverwaltung – C#, WPF, SQLite
+- Kontaktverwaltung – C#, Entity Framework Core, SQL Server
 - Filmbewertung – ASP.NET Core MVC, SQL Server
 
 [➡️ Zu meinem Portfolio](https://github.com/MazenHasako/Portfolio)
@@ -65,7 +65,7 @@ aus meiner bisherigen Umschulung vor:
 | Projekt | Technologien |
 |---|---|
 | Warenlagerverwaltung | C#, Entity Framework, SQL |
-| Kontaktverwaltung | C#, WPF, SQLite |
+| Kontaktverwaltung (WPF-Übung) | C#, WPF, SQLite |
 | Produktverwaltung | C#, WPF, JSON |
 | Filmsuche | ASP.NET MVC, jQuery, AJAX |
 | Leistungsdaten in Echtzeit | WebSockets, JavaScript |
