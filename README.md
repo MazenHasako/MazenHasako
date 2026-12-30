@@ -47,6 +47,19 @@ Ich möchte technische Lösungen entwickeln, die reale Probleme lösen und einen
 
 ---
 
+## 💻 Mein Portfolio
+
+In meinem Portfolio stelle ich ausgewählte Projekte
+aus meiner bisherigen Umschulung vor:
+
+- Warenlagerverwaltung – C#, Entity Framework Core, SQL
+- Kontaktverwaltung – C#, WPF, SQLite
+- Filmbewertung – ASP.NET Core MVC, SQL Server
+
+[➡️ Zu meinem Portfolio](https://github.com/MazenHasako/Portfolio)
+
+---
+
 ## 🚀 Bisherige Projekte und Übungen
 
 | Projekt | Technologien |
